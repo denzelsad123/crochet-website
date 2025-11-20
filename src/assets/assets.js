@@ -199,6 +199,7 @@ export const products = [
         description: "8 legs, endless cuteness your favorite color or fruit",
         price: 100,
         image: [p_img7, p_img7_2, p_img7_3, p_img7_4, p_img7_5],
+        modelUrl: "",
         category: "Accessories",
         subCategory: "Keychains",
         sizes: ["S"],
